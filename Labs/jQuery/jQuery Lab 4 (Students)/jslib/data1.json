@@ -1,0 +1,6 @@
+{
+    "name": "Mary",
+    "birthday": {"day":22, "month":8, "year": 1995},
+    "sex": "female"
+}
+

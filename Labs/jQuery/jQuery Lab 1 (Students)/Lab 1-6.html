@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>the title</title>
+  <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+
+  <script type="text/javascript">
+      $(document).ready(function () {
+        $("button").click(function () {
+          $(this).css("background-color", "red");
+        });
+        $("button").dblclick(function () {
+          $(this).css("background-color", "blue");
+        });
+      });
+  </script>
+
+
+</head>
+
+<body>
+  <h1>Tic-Tac-Toe</h1>
+
+  <table border="1">
+    <tr>
+      <th><button>&nbsp</button></th>
+      <th><button>&nbsp</button></th>
+      <th><button>&nbsp</button></th>
+    </tr>
+    <tr>
+      <th><button>&nbsp</button></th>
+      <th><button>&nbsp</button></th>
+      <th><button>&nbsp</button></th>
+    </tr>
+    <tr>
+      <th><button>&nbsp</button></th>
+      <th><button>&nbsp</button></th>
+      <th><button>&nbsp</button></th>
+    </tr>
+  </table>
+</body>
+
+</html>

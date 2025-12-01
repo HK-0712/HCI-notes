@@ -1,0 +1,30 @@
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>jQuery Lab 5-2</title>
+    <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("li").each(function(index){
+                    $(this).delay(500 * index).fadeOut(1000);
+                });
+            });
+        });
+    </script>
+</head>
+
+<body>
+    <ul>
+        <li>List Item 1</li>
+        <li>List Item 2</li>
+        <li>List Item 3</li>
+        <li>List Item 4</li>
+        <li>List Item 5</li>
+        <br />
+        <button id="btn">Fade Out</button>
+    </ul>
+</body>
+
+</html>

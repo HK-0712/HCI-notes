@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <title>the title</title>
+   <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+
+   <script type="text/javascript" language="javascript">
+      $(document).ready(function() {
+         $("#button1").click(function() {
+            var user = $("input").val();
+            $("#divid").html("Welcome " + user);
+            alert("You have logged in successfully " + user);
+         });
+
+         $("#button2").click(function() {
+            $("input").val("");
+            $("#divid").attr("value", "");
+         });
+      });
+   </script>
+</head>
+
+<body>
+   <div>
+      <h1>ABC Company Ltd.</h1>
+      <p>Username: <input value=""></input></p>
+      <p><button id="button1">Login</button>
+         <button id="button2">Reset</button>
+      </p>
+      <div id="divid"></div>
+   </div>
+
+</body>
+
+</html>

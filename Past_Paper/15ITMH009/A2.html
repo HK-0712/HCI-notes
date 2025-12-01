@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice Details - Completed</title>
+  <style>
+  </style>
+</head>
+<body>
+  <!--
+    此檔案為題目 A2 的範例解答（HTML 範例）
+    補上的位置與對應 (i) ~ (vii) 都已實作完成，並加入繁體中文註解
+  -->
+
+  <form oninput="this.p.value = (Number(this.x.value) || 0) * (Number(this.y.value) || 0)"><!-- (i) 當表單內有輸入改變時，更新輸出值。使用 this.p/this.x/this.y 以取得 form 的命名欄位 -->
+    <h1>Invoice Details:</h1>
+    <label for="product">Product: </label>
+    <input list="productlist" id="product" name="product" type="text" /><!-- (ii) list 屬性使用 id 對應 datalist -->
+    <datalist id="productlist">
+      <option label="Desktop" value="Desktop"></option>
+      <option label="Notebook" value="Notebook"></option>
+      <option label="Laptop" value="Laptop"></option>
+      <option label="Tablet" value="Tablet"></option>
+    </datalist>
+    <br /><br />
+    Delivery Date: <input type="date" min="2016-01-09" max="2016-02-09" /><!-- (iii) 設定日期範圍 min/max，限制 2016-01-09 至 2016-02-09 -->
+    <p>Unit Price: $<input type="text" id="x" name="x" value="300" /><!-- (iv) 單價欄位，id 與 name 為 x，作為計算使用 --></p>
+    <p>Quantity: <input type="number" id="y" name="y" value="1" min="1" max="10" /><!-- (v) (vi) 使用 type=number，並限制 min=1, max=10 --> </p>
+    <p>Total Cost: $<output name="p" id="p" for="x y">0</output> <!-- (vii) 使用 output 元件，name=p 並且 for 指定要監聽的欄位 id x 與 y --> </p>
+    <hr />
+  </form>
+
+  <!-- 以下為額外說明 (繁體中文) -->
+  <!--
+    說明：
+      - 交貨日期限制為 2016-01-09 至 2016-02-09（透過 date input 的 min / max 實作）
+      - 數量範圍 1 到 10（使用 number input 的 min / max 屬性）
+      - 總金額計算：Total Cost = Unit Price * Quantity（在 form 的 oninput 事件中更新 output）
+      - 為了避免空值造成計算錯誤，使用 Number(...) 與 || 0 來確保計算都是數值格式
+  -->
+
+  <!-- 程式碼示意：
+       oninput="this.p.value = (Number(this.x.value) || 0) * (Number(this.y.value) || 0)"
+       - this.x 是表單內 name/id 為 x 的欄位
+       - this.y 是表單內 name/id 為 y 的欄位
+       - this.p 是 output name 為 p 的輸出欄位
+  -->
+
+  <!-- 小技巧 / 建議：
+       - 可以另外加上輸入驗證（pattern 或 JS 驗證），例如檢查單價是否為正數
+       - 若希望金額格式化為千分位或兩位小數，可在 oninput 中使用額外格式化函式
+  -->
+
+</body>
+</html>

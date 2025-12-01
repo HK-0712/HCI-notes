@@ -1,0 +1,29 @@
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>jQuery Lab 5-1</title>
+    <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#div1")
+                    .css({ display: "none", width: "100px", height: "100px" })
+                    .show()
+                    .animate({ width: "400px", height: "400px" }, 3000);
+            });
+        });
+    </script>
+    <style>
+        #div1 {display: none;width: 400px;height: 400px;border: solid 1px #000080;background-color: #AFA;font-family: 'MS Serif', 'New York', serif;font-size: xx-large;}
+    </style>
+</head>
+
+<body>
+    <center>
+        <input id="btn" type="button" value="FirstjQueryDemo" />
+        <div id="div1">Hello World!</div>
+    </center>
+</body>
+
+</html>

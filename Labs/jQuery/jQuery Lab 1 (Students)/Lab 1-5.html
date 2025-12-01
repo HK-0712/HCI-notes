@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <title>the title</title>
+   <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+
+   <script type="text/javascript">
+      $(document).ready(function () {
+         var lis = $('li');
+         text = "";
+
+         for(i = 0; i < lis.length; i++) {
+            text += "Found item: " + lis [i].innerHTML + "\n";
+         }
+         alert(text);
+      });
+  </script>
+
+</head>
+
+<body>
+   <ol>
+      <li>This is the first item.</li>
+      <li>This is the second item.</li>
+      <li>This is the third item.</li>
+   </ol>
+</body>
+
+</html>

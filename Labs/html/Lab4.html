@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .title{
+            font-family: monospace;
+        }
+
+        .forms{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .form{
+            width: 50%;
+            height: auto;
+            display: grid;
+            place-items: center;
+        }
+        .innerForm{
+            display: grid;
+            place-items: start;
+            width: 90%;
+            border: 1.5px solid rgb(194, 194, 194);
+            border-radius: 5px;
+        }
+        .innerForm *{
+            margin: 10px;
+            width: 90%;
+        }
+        .innerForm input{
+            margin-top: 0;
+            border: 1.5px solid rgb(194, 194, 194);
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .lower{
+            display: flex;
+            justify-content: center;
+        }
+        .lower-content *{
+            font-family: monospace;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            align-items: center;
+            justify-items: center;
+        }
+        .lower-content h2{
+            margin: 20px 0 20px 0;
+        }
+        input[type="color"]{
+            place-self: center;
+            margin: 20px 0 20px 0;
+            width: 200px;
+            border: 3px solid rgb(240, 240, 240);
+        }
+        .range{
+            display: flex;
+            justify-content: center;
+        }
+        input[type=range]{
+            place-self: center;
+            margin: 20px;
+            width: 200px;
+            border: 3px solid rgb(240, 240, 240);
+        }
+        input[type=submit]{
+            padding: 20px;
+            font-size: 30px;
+            place-self: center;
+            background-color: #7ab526;
+            border-radius: 8px;
+            font-weight: bold;
+            color: white;
+            border: none;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="title">Sign up for our amazing product. It's amazing.</h1>
+    <div class="forms">
+        <div class="form">
+            <div class="innerForm">
+                <p>Name</p>
+                <input type="text">
+                <p>Birthday</p>
+                <input type="date">
+                <p>Website</p>
+                <input type="url" placeholder="http://mysite.com">
+                <p>Job</p>
+                <input type="text">
+                <p>Approx. annual salary</p>
+                <input type="number" placeholder="$">
+            </div>
+        </div>
+        <div class="form">
+            <div class="innerForm">
+                <p>Address line 1</p>
+                <input type="addre">
+                <p>Address line 2</p>
+                <input type="text">
+                <p>Country</p>
+                <input type="text">
+                <p>Tel</p>
+                <input type="tel" placeholder="e.g. 012345">
+                <p>Email</p>
+                <input type="email">
+            </div>
+        </div>
+    </div>
+    <div class="lower">
+        <div class="lower-content">
+            <h2>Personalise your profile</h2>
+            <p>choose a page color</p>
+            <input type="color">
+            <p>Finally, on a scale of 1 to 10, how excited are you about HTML5 forms?</p>
+            <div class="range">
+                1
+                <input type="range" min="1" max="10" value="5">
+                10
+            </div>
+            <input type="submit" value="Sign up!">
+        </div>
+    </div>
+</body>
+</html>

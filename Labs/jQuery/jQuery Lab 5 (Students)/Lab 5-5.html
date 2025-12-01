@@ -1,0 +1,46 @@
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>jQuery Lab 5-5</title>
+    <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+    <script type="text/javascript" src="jslib/jquery-ui-1.11.4.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+                $("#div1").animate({
+                    left: "250px"
+                }, 3000, function(){
+                    $("#div1").animate({
+                        left: "10px"
+                    }, 3000, function(){
+                        $("<div>Finished</div>").dialog();
+                    });
+                });
+            });
+            $("#btn2").click(function(){
+                $("#div1").effect("shake", {times: 6}, 2000);
+            });
+            $("#btn3").click(function(){
+                $("#div1").effect("fold", {}, 2000);
+            });
+            $("#btn4").click(function(){
+                $("#div1").effect("explode", {}, 3000);
+            });
+        });
+    </script>
+    <style>
+        #div1 {background:green; left:10px; top:100px; height:100px; width:100px; position:absolute;}
+    </style>
+</head>
+
+<body>
+    <button id="btn1">Moving</button>
+    <button id="btn2">Shake</button>
+    <button id="btn3">Fold</button>
+    <button id="btn4">Explode</button>
+    <p>Moving the square!</p>
+    <div id="div1"></div>
+</body>
+
+</html>

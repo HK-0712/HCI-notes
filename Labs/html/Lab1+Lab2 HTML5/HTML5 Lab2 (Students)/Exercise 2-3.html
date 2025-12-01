@@ -1,0 +1,68 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <style type="text/css">
+        #div1, #div2, #div3, #div4, #div5, #div6, #div7, #div8, #div9
+        {float:left; width:100px; height:35px; margin:10px;padding:10px;border:1px solid #aaaaaa;}
+    </style>
+    <script>
+        function allowDrop(ev) {
+            ev.preventDefault();
+        }
+
+        function drag(ev) {
+            ev.dataTransfer.setData("Text", ev.target.id);
+        }
+        
+        function drop(ev) {
+            ev.preventDefault();
+            var data = ev.dataTransfer.getData("Text");
+            ev.target.appendChild(document.getElementById(data));
+        }
+    </script>
+</head>
+
+<body>
+    <div id="div1" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <!-- Add the other eight divisions -->
+    <div id="div2" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div3" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div4" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div5" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div6" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div7" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div8" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    <div id="div9" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+
+
+
+
+
+
+
+
+    <img src="img/logo_vtc.jpg" draggable="true" ondragstart="drag(event)" id="drag1" width="80" height="31">
+    <!-- Add the other nine images -->
+    <img src="img/logo_vtc.jpg" draggable="true" ondragstart="drag(event)" id="drag2" width="80" height="31">
+    <img src="img/logo_vtc.jpg" draggable="true" ondragstart="drag(event)" id="drag3" width="80" height="31">
+    <img src="img/logo_vtc.jpg" draggable="true" ondragstart="drag(event)" id="drag4" width="80" height="31">
+    <img src="img/logo_vtc.jpg" draggable="true" ondragstart="drag(event)" id="drag5" width="80" height="31">
+    <img src="img/NWLOGO.JPG" draggable="true" ondragstart="drag(event)" id="drag6" width="80" height="31">
+    <img src="img/NWLOGO.JPG" draggable="true" ondragstart="drag(event)" id="drag7" width="80" height="31">
+    <img src="img/NWLOGO.JPG" draggable="true" ondragstart="drag(event)" id="drag8" width="80" height="31">
+    <img src="img/NWLOGO.JPG" draggable="true" ondragstart="drag(event)" id="drag9" width="80" height="31">
+    <img src="img/NWLOGO.JPG" draggable="true" ondragstart="drag(event)" id="drag10" width="80" height="31">
+
+
+
+
+
+
+
+
+
+    
+</body>
+
+</html>

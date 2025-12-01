@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Exercise 5-1</title>
+</head>
+<body>
+  <form>
+    <p><strong>Enter marks of 5 students:</strong></p>
+
+    <div class="row">
+      <label for="s1">Student 1</label>
+      <input id="s1" type="number" min="0" max="100" oninput="compute()" />
+    </div>
+    <div class="row">
+      <label for="s2">Student 2</label>
+      <input id="s2" type="number" min="0" max="100" oninput="compute()" />
+    </div>
+    <div class="row">
+      <label for="s3">Student 3</label>
+      <input id="s3" type="number" min="0" max="100" oninput="compute()" />
+    </div>
+    <div class="row">
+      <label for="s4">Student 4</label>
+      <input id="s4" type="number" min="0" max="100" oninput="compute()" />
+    </div>
+    <div class="row">
+      <label for="s5">Student 5</label>
+      <input id="s5" type="number" min="0" max="100" oninput="compute()" />
+    </div>
+
+    <p>Average: <output id="avg">58.6</output></p>
+  </form>
+
+  <script>
+    function compute() {
+      const ids = ['s1','s2','s3','s4','s5'];
+      const vals = ids.map(id => {
+        const el = document.getElementById(id);
+        let v = parseFloat(el.value);
+        if (isNaN(v)) v = 0;
+        // enforce 0-100
+        v = Math.max(0, Math.min(100, v));
+        return v;
+      });
+      const sum = vals.reduce((a,b)=>a+b,0);
+      const avg = sum / vals.length;
+      // show one decimal place like example
+      document.getElementById('avg').value = avg.toFixed(1);
+    }
+
+    // 初始化顯示
+    compute();
+  </script>
+</body>
+</html>

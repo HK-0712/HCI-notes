@@ -1,0 +1,30 @@
+<html>
+
+<head>
+   <title>the title</title>
+   <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+   <script type="text/javascript" language="javascript">
+      $(document).ready(function(){
+         $("#driver").click(function(){
+            $.getJSON('jslib/data1.json', function(jd){
+               $('#stage')
+                  .html('<p> Name: ' + jd.name + '</p>')
+                  .append('<p> Day: ' + jd.birthday.day + '</p>')
+                  .append('<p> Month: ' + jd.birthday.month + '</p>')
+                  .append('<p> Year: ' + jd.birthday.year + '</p>')
+                  .append('<p> Sex: ' + jd.sex + '</p>')
+            });
+         });
+      });
+   </script>
+</head>
+
+<body>
+   <p>Click on the button to load the record:</p>
+   <div id="stage" style="background-color:pink;">
+      STAGE
+   </div>
+   <input type="button" id="driver" value="Load Data" />
+</body>
+
+</html>

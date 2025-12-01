@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<form oninput="
+    var weight = parseFloat(w.value);
+    var height = parseFloat(h.value) / 100;
+    var bmi = weight / (height * height);
+    bmiResult.value = bmi.toFixed(2);
+    bmiMeter.value = bmi;
+">
+    Weight (kg): <input type="number" id="w" name="w" min="0" max="300" value="58"><br>
+    Height (cm): <input type="number" id="h" name="h" min="0" max="250" value="180"><br>
+    BMI: <meter id="bmiMeter" min="10" max="40" low="18.5" high="24" optimum="21" value="17.9"></meter>
+    <output name="bmiResult" for="w h">17.9</output>
+</form>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Hey</title>
+  <!-- Your input here -->
+  <!-- Remember to load the jQuery library -->
+  <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+
+  <script type="text/javascript">
+    $(document).ready(function () {
+      $("button").click(function () {
+        $(this).css("background-color", "red");
+      });
+      $("input").focus(function () {
+        $(this).css("background-color", "green");
+      });
+      $("input").keyup(function () {
+        $(this).css("background-color", "red");
+      });
+      $("input").blur(function () {
+        $(this).css("background-color", "blue");
+      });
+    });
+  </script>
+</head>
+
+<body>
+  <button>Click</button>
+  <input type="text" value="Input here" />
+</body>
+
+</html>

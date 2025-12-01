@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>title</title>
+   <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+
+   <script type="text/javascript" language="javascript">
+    $(document).ready(function() {
+
+      var turn=0;
+
+      $(":button").click(function() {
+        if (turn%2== 0) {
+          if ($(this).val() == "X"||$(this).val()=="O") {
+            alert("Invalid Move");
+          } else {
+            $(this).val("X");
+            $(this).css("background-color", "red");
+            turn++;
+          }
+        } else {
+          if ($(this).val()=="X"||$(this).val()=="O") {
+            alert("Invalid Move");
+          } else {
+            $(this).val("O");
+            $(this).css("background-color", "green");
+            turn++;
+          }
+        }
+      });
+
+    });
+   </script>
+</head>
+
+<body>
+
+  <h1>Tic-Tac-Toe</h1>
+
+  <table border="1">
+    <tr>
+      <th><input type=button class="abc" value=&nbsp></th>
+      <th><input type=button class="abc" value=&nbsp></th>
+      <th><input type=button class="abc" value=&nbsp></th>
+    </tr>
+    <tr>
+      <th><input type=button class="abc" value=&nbsp></th>
+      <th><input type=button class="abc" value=&nbsp></th>
+      <th><input type=button class="abc" value=&nbsp></th>
+    </tr>
+    <tr>
+      <th><input type=button class="abc" value=&nbsp></th>
+      <th><input type=button class="abc" value=&nbsp></th>
+      <th><input type=button class="abc" value=&nbsp></th>
+    </tr>
+  </table>
+
+</body>
+
+</html>

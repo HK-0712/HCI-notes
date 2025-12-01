@@ -1,0 +1,40 @@
+<html>
+
+<head>
+   <title>the title</title>
+   <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+   <script type="text/javascript" language="javascript">
+      $(document).ready(function(){
+         $("#driver").click(function(){
+            $.getJSON('jslib/resultEX.json', function(jd){
+               var contents = "";
+               contents += "<table>";
+               contents += "<tr><th>Stud_ID</th><th>Name</th><th>LastName</th><th>Age</th><th>Sex</th></tr>"
+                  for(var i=0 ; i<4 ; i++){
+                     contents += ("<tr>" + "<td>" + jd.studid[i] + "</td>" + "<td>" + jd.name[i] + "</td>" + "<td>" + jd.lastname[i] + "</td>" + "<td>" + jd.age[i] + "</td>" + "<td>" + jd.sex[i] + "</td>" + "<tr>")
+                  }
+               contents += "</table>"
+               $("#stage").html(contents)
+            });
+         });
+      });
+   </script>
+   <style>
+      table,td,th {border:1px solid black;border-collapse: collapse;}
+      td {background-color:pink;}
+      th {background-color:green;}
+      td,th {width:100px}
+   </style>
+</head>
+
+<body>
+   <p>Click on the button to load students' records:</p>
+   <pre>
+   <div id="stage" >
+            STAGE
+   </div>
+   </pre>
+   <input type="button" id="driver" value="Load Data" />
+</body>
+
+</html>

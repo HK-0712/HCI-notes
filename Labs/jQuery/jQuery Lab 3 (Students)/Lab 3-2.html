@@ -1,0 +1,49 @@
+<html>
+
+<head>
+  <title>the title</title>
+
+  <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+  <script type="text/javascript" language="javascript">
+      $(document).ready(function(){
+          $("#Apple").click(function() {
+              $("#A li").addClass("selected_red");
+              $("#S li").removeClass("selected_blue");
+              $('#A').css('display', 'block');
+              $('#S').css('display', 'none');
+          });
+          $("#Samsung").click(function() {
+              $("#S li").addClass("selected_blue");
+              $("#A li").removeClass("selected_red");
+              $('#S').css('display', 'block');
+              $('#A').css('display', 'none');
+          });
+      })
+  </script>
+  <style>
+      .selected_red {  color: red; }
+      .selected_blue { color: blue; }
+  </style>
+
+</head>
+
+<body>
+  <input type="button" id="Apple" value="Apple" />
+  <input type="button" id="Samsung" value="Samsung" />
+  <div id="A">
+    <ul>
+      <li>iPhone</li>
+      <li>iPad</li>
+      <li>iPod</li>
+    </ul>
+  </div>
+  <div id="S">
+    <ul>
+      <li>Galaxy Tab</li>
+      <li>Galaxy Note</li>
+      <li>Galaxy S3</li>
+    </ul>
+  </div>
+</body>
+
+</html>

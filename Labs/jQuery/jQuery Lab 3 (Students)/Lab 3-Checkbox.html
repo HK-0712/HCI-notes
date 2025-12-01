@@ -1,0 +1,32 @@
+<html>
+
+<head>
+   <title>the title</title>
+   <script type="text/javascript" src="jslib/jquery-1.11.1.js"></script>
+   <script type="text/javascript" language="javascript">
+      $(document).ready(function () {
+         $(":checkbox").change(function () {
+            var sum = 0;
+            $(":checkbox:checked").each(function () {
+               sum += parseInt($(this).val());
+            });
+            $("button").text("Sum = " + sum);
+         });
+         $("button").click(function (){
+            alert("Confirmed " + $("button").text());
+         })
+      });
+   </script>
+</head>
+
+<body>
+   <h1>Choose the following items:</h1>
+   <div>
+      <input type="checkbox" id="cb1" value="1">One($1)</input><br>
+      <input type="checkbox" id="cb2" value="2">Two($2)</input><br>
+      <input type="checkbox" id="cb3" value="3">Three($3)</input><br><br>
+      <button>Sum = 0</button>
+   </div>
+</body>
+
+</html>

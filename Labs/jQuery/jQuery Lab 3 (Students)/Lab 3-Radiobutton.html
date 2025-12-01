@@ -1,0 +1,24 @@
+<html>
+
+<head>
+    <script src="jslib/jquery-1.11.1.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $(":radio").click(function () {
+                let val = $(":radio:checked").val();
+                $("#some_textarea").text("Product chosen: " + val);
+            });
+		});
+    </script>
+</head>
+
+<body>
+    <label>Products List </label><br>
+    <input type="radio" name="radio" value="Tablet">Tablet
+    <input type="radio" name="radio" value="Desktop">Desktop
+    <input type="radio" name="radio" value="Notebook">Notebook
+    <input type="radio" name="radio" value="Smartphone">Smartphone
+    <div id="some_textarea"></div>
+</body>
+
+</html>
